@@ -1,0 +1,232 @@
+[
+  {
+    "index": 0,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedRF_WindowSpeciesVolumeRF_WindowSpeciesVolumeSampler",
+        "dimension": "3D"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedRF_WindowSpeciesVolumeRF_WindowSpeciesVolumeSampler",
+        "dimension": "3D"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedWebCrackGeometryWebCrackGeometrySampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 3,
+        "name": "SPIRV_Cross_CombinedWebCrackMaskWebCrackMaskSampler",
+        "dimension": "2D"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedWebCrackGeometryWebCrackGeometrySampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 3,
+        "name": "SPIRV_Cross_CombinedWebCrackMaskWebCrackMaskSampler",
+        "dimension": "2D"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedCoefficientsCoefficientsSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 3,
+        "name": "SPIRV_Cross_CombinedScatteringScatteringSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 4,
+        "name": "SPIRV_Cross_CombinedWebColorLossWebColorLossSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 5,
+        "name": "SPIRV_Cross_CombinedWebBallisticWebBallisticSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 6,
+        "name": "SPIRV_Cross_CombinedPreviousPreviousSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 7,
+        "name": "SPIRV_Cross_CombinedDirectSourceDirectSourceSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 8,
+        "name": "SPIRV_Cross_CombinedCrackLinksCrackLinksSampler",
+        "dimension": "2D"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebShellWebShellSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedRF_CrackMapRF_CrackMapSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 3,
+        "name": "SPIRV_Cross_CombinedRF_CrackSurfaceRF_CrackSurfaceSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 5,
+        "name": "SPIRV_Cross_CombinedPreIntegratedGFPreIntegratedGFSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 6,
+        "name": "SPIRV_Cross_CombinedRF_JadeMeatTextureRF_JadeMeatTextureSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 7,
+        "name": "SPIRV_Cross_CombinedRF_GemDetailTextureRF_GemDetailTextureSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 8,
+        "name": "SPIRV_Cross_CombinedRF_WindowSpeciesVolumeRF_WindowSpeciesVolumeSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 9,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 10,
+        "name": "SPIRV_Cross_CombinedWM_CrackShapeSPIRV_Cross_DummySampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 11,
+        "name": "SPIRV_Cross_CombinedAmbientFieldAmbientFieldSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 12,
+        "name": "SPIRV_Cross_CombinedTorchFieldTorchFieldSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 13,
+        "name": "SPIRV_Cross_CombinedWebBallisticWebBallisticSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 14,
+        "name": "SPIRV_Cross_CombinedDirectSourceDirectSourceSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 15,
+        "name": "SPIRV_Cross_CombinedRF_ShellLookupRF_ShellLookupSampler",
+        "dimension": "2D"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedWebGeometrySDFWebGeometrySDFSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 2,
+        "name": "SPIRV_Cross_CombinedCoefficientsCoefficientsSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 3,
+        "name": "SPIRV_Cross_CombinedScatteringScatteringSampler",
+        "dimension": "2D"
+      },
+      {
+        "binding": 4,
+        "name": "SPIRV_Cross_CombinedRF_WindowSpeciesVolumeRF_WindowSpeciesVolumeSampler",
+        "dimension": "3D"
+      },
+      {
+        "binding": 5,
+        "name": "SPIRV_Cross_CombinedWM_CrackShapeSPIRV_Cross_DummySampler",
+        "dimension": "2D"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "bindings": [
+      {
+        "binding": 1,
+        "name": "SPIRV_Cross_CombinedRF_WindowSpeciesVolumeRF_WindowSpeciesVolumeSampler",
+        "dimension": "3D"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+.frame-meter{position:absolute;z-index:1;top:8px;left:8px;max-width:calc(100% - 16px);padding:5px 8px;border-radius:4px;background:#10141cdb;color:#edf1f7;font:12px/1.4 Consolas,Microsoft YaHei,monospace;font-variant-numeric:tabular-nums;pointer-events:none}
