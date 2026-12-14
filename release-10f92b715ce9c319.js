@@ -1,0 +1,1 @@
+importScripts('./release-worker.js')
