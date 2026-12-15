@@ -1,0 +1,1 @@
+import {prepare} from '../entry-v1.js';await prepare();

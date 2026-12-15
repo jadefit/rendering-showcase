@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="翡翠模拟器作品集。观察雕刻形态下的玉质表现与液体材质的半透明渲染。">
+  <title>Jade Simulator Showcase / 翡翠模拟器：材质表现与加工效果展示</title>
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="intro">
+      <h1>Jade Simulator <em>Showcase</em></h1>
+      <h2>翡翠模拟器：材质表现与加工效果展示</h2>
+    </header>
+    <div class="layout">
+      <aside aria-labelledby="directory-title">
+        <h2 id="directory-title">目录</h2>
+        <div id="scene-tabs" role="tablist" aria-labelledby="directory-title" aria-orientation="vertical">
+          <button type="button" role="tab" data-scene="carving"><span>01</span>雕刻形态下的玉质表现</button>
+          <button type="button" role="tab" data-scene="liquid"><span>02</span>半透明渲染在液体材质中的应用</button>
+        </div>
+      </aside>
+      <section id="studio" role="tabpanel" tabindex="0">
+        <header class="bar"><h2 id="studio-title"></h2></header>
+        <div class="view-stack">
+          <iframe id="sculpt" title="WebGPU 玉石雕刻工作台" hidden></iframe>
+          <iframe id="liquid-view" title="fakestone · 液体材质" hidden></iframe>
+          <iframe id="observe" title="材质观察场景" hidden></iframe>
+        </div>
+        <div class="actions">
+          <button type="button" id="view-tools" hidden disabled>工具参数</button>
+          <button type="button" id="randomize" hidden disabled>随机参数</button>
+          <a id="standalone" href="./r682/" target="_blank" rel="noopener">单独打开</a>
+        </div>
+        <div class="caption"><p id="gesture"></p><span id="state" role="status"></span></div>
+        <div id="scene-copy" class="scene-copy"></div>
+        <noscript>请启用 JavaScript 以切换场景，也可<a href="./r682/">打开独立雕刻页</a>。</noscript>
+      </section>
+    </div>
+  </main>
+  <script>navigator.serviceWorker?.getRegistration('./').then(r=>r?.update()).catch(()=>{});</script>
+  <script type="module">import {home} from "./r682/entry-v1.js";home().catch(e=>{document.querySelector("#state").textContent=e.message})</script>
+</body>
+</html>
