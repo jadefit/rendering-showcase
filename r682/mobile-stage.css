@@ -1,0 +1,17 @@
+@media (max-width:1000px), (max-height:540px) {
+  .touch-stage .layout:has(#sculpt:not([hidden])) {grid-template-columns:minmax(0,1fr);grid-template-areas:"directory" "studio"}
+  .touch-stage .view-stack:has(>#sculpt:not([hidden])) {width:100%;height:min(100dvh,65vw)}
+  .touch-stage .view-stack>#sculpt:not([hidden]), .touch-stage .standalone-stage>iframe {width:100%;height:100%;border:0}
+  .touch-stage #studio:has(#sculpt:not([hidden])) #gesture {font-size:0}
+  .touch-stage #studio:has(#sculpt:not([hidden])) #gesture::after {content:"手电模式：单指拖动转石 · 笔刷模式：单指雕刻";font-size:13px}
+  .touch-stage .sculpt-panel {width:min(27vw,190px);max-height:calc(100% - 16px);overflow:auto}
+  .touch-stage .standalone-stage {position:absolute;inset:0}
+}
+@media (orientation:portrait) and (max-width:1000px) {
+  .touch-stage .view-stack:has(>#sculpt:not([hidden])) {height:88dvh;container-type:size}
+  .touch-stage .standalone-stage {container-type:size}
+  .touch-stage .view-stack>#sculpt:not([hidden]), .touch-stage .standalone-stage>iframe {
+    position:absolute;top:0;left:100%;width:100cqh;height:100cqw;
+    transform-origin:0 0;transform:rotate(90deg)
+  }
+}
